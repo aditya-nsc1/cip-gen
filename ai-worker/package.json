@@ -1,0 +1,38 @@
+{
+  "name": "auto-cip-generator",
+  "version": "1.0.0",
+  "description": "A system that generates automatic change implementation plans based on problem statements.",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "axios": "^0.21.1",
+    "dotenv": "^10.0.0",
+    "typescript": "^4.4.4"
+  },
+  "devDependencies": {
+    "@types/jest": "^26.0.0",
+    "@types/node": "^14.14.31",
+    "jest": "^27.0.0",
+    "ts-jest": "^27.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/auto-cip-generator.git"
+  },
+  "keywords": [
+    "CIP",
+    "change implementation plan",
+    "AI",
+    "automation"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/auto-cip-generator/issues"
+  },
+  "homepage": "https://github.com/yourusername/auto-cip-generator#readme"
+}
